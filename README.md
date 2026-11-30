@@ -63,7 +63,7 @@ The proxy is a **transparent** `stdio ↔ Streamable HTTP` bridge: it forwards `
 | **Data Streams** | `list_streams`, `upload_stream_data` *(approval-gated)*, `get_stream`, `delete_streams` *(plus deprecated `create_stream` alias)* |
 | **RPC** | `send_rpc` *(approval-gated)* |
 | **Rule Chains** | `list_rule_chain_nodes`, `build_rule_chain`, `validate_rule_chain`, `create_rule_chain`, `duplicate_rule_chain`, `deploy_rule_chain`, `delete_rule_chain_nodes`, `create_and_deploy_rule_chain`, `list_rule_chains`, `get_rule_chain` |
-| **Machine Learning (`/v2/ml`)** | `list_ml_algorithms`, `validate_ml_configuration`, `profile_device_for_ml`, `list_ml_models`, `get_ml_model`, `get_ml_result`, `create_ml_model`, `update_ml_model`, `duplicate_ml_model`, `delete_ml_model`, `train_ml_model`, `run_ml_inference` |
+| **Machine Learning** | `list_ml_algorithms`, `validate_ml_configuration`, `profile_device_for_ml`, `list_ml_models`, `get_ml_model`, `get_ml_result`, `create_ml_model`, `update_ml_model`, `duplicate_ml_model`, `delete_ml_model`, `train_ml_model`, `run_ml_inference` |
 
 - **Resources (6):**
   - `favoriot://platform/overview` *(what Favoriot IoT/M2M middleware is, architecture, 5-tier hierarchy, capability map)*
